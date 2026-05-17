@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sentence-transformers
+transformers
+torch
+chromadb
+pdfplumber
+Pillow
+pandas
+python-dotenv
+python-multipart
+PyMuPDF
+opencv-python
+pytesseract
+google-generativeai

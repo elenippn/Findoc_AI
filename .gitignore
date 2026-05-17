@@ -1,0 +1,28 @@
+# Data Directories
+crystal_photos/*.jpg
+crystal_photos/*.jpeg
+crystal_photos/*.png
+crystal_photos/*.tiff
+crystal_photos/*.webp
+noisy_photos/*.jpg
+noisy_photos/*.jpeg
+noisy_photos/*.png
+noisy_photos/*.webp
+
+# Kaggle/HF Caches (if any)
+.kaggle/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Project specific
+vector_store/
+rag/chroma_db/
+ocr_tool/extracted_text.json
+test_ocr_debug.png

@@ -1,0 +1,2636 @@
+--- BEGIN FILE: batch1-0002.jpg ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+___) Seller: Client:
+Fitzpatrick and Sons Duneari PLC
+00480. Cook.Cove: Unit.8799 Box 0703
+Spencerport, UT 12036 DPO, AP’81970
+Tax d:998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+____] ITEMS
+No. Déscription Qty UM Net price Networth VAT [%] Gross
+worth
+4, HPDEsktop Computer rey 400 ach 139595 559/80 10% 615,78
+| SSDP22 "LED I} Windows LO
+2. CUSTOM BUILT.AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER. GAMING
+COMPUTER., 32 GB.RAM,
+3, Fast Dell Optiplex. Desktop BE 1,00. each 217,00 217,00 10% 238,70
+4. Dell Optiplex 790 Computer 17 3,00 ‘each 159,99 479,97 10% 527,97
+@.3.40 Ghz Quad. Core’250GB
+4GB Working
+5. Vitikage Mierosolutions, Pentium 200 ach 390/00 780,00 10% ‘858,00
+lasmbhiziDesktop Tower Pe
+Windows(95 5:25, Floppy
+VAT [%] Net worth VAT Gross worth
+| LO%. 6 236,77 62368 6 860,45.
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+DS 03032012
+S DEE
+00480.0. U.8799R0703
+S,U12036 D,81970
+
+| LO%. 6 236,77 62368 6 860,45.
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+DS 03032012
+S DEE
+00480.0. U.8799R0703
+S,U12036 D,81970
+099899.5253 911827132
+R92RR73499358975916
+ES
+.D U S
+4,URDESEED 400€ 139595 55980 10 615,78
+, SSD22EDS20
+2.USRU,.DR2E 3,00 1400,00 4200,00 10 4620,00
+REDRRER.
+UER.,326E.R,
+3,D.DE 1,00. 217,00 217,00 10 238,70
+4.D79017 3,00 159,99 479,97 10 527,97
+.3.402.250E
+46
+5.S, 200€ 39000 780,00 10 858,00
+3DEE
+S95525,E
+, 10. 623677 62368 6860,45.
+$6236,77 $623,68 $6860,45
+--- VARIANT ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+Seller: Client:
+Fitzpatrick and Sons Duncan PLC
+00480 Cook Cove Unit 8799 Box 0703
+Spencerport, UT 12036 DPO AP 81970
+Tax Id: 998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. HP Desktop Computer PC {J 4,00 each 139,95 559,80 10% 615,78
+Core i5 16GB 2TB HD 256GB
+SSD 22" LCD J Windows 10
+
+rice Net worth VAT [%] Gross
+worth
+1. HP Desktop Computer PC {J 4,00 each 139,95 559,80 10% 615,78
+Core i5 16GB 2TB HD 256GB
+SSD 22" LCD J Windows 10
+2. CUSTOM BUILT AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER GAMING
+COMPUTER , 32 GB RAM,
+3. Fast Dell Optiplex Desktop PC 1,00 each 217,00 217,00 10% 238,70
+Computer Dual Core 3.4Ghz
+8GB 1TB Win 10 Pro WIFI
+4. Dell Optiplex 790 Computer i7 3,00 each 159,99 479,97 10% 527,97
+@ 3.40 Ghz Quad Core 250GB
+4GB Working
+5. Vintage Microsolutions Pentium 2,00 each 390,00 780,00 10% 858,00
+133mhz Desktop Tower PC
+Windows 95 5.25 Floppy
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 6 236,77 623,68 6 860,45
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+DSS 03032012
+S D
+00480 U8799R0703
+S,U12036 D81970
+998995253 911827132
+E92RE73499358975916
+ES
+.D U S
+1. D 4,00 E 139,95 559,80 10 615,78
+5162D2566
+SSD22D10
+2. USUDR2E 3,00 1400,00 4200,00 10 4620,00
+REDRER
+UER,32ER,
+3. DD 1,00 E 217,00 217,00 10 238,70
+D3.4
+8110
+
+139,95 559,80 10 615,78
+5162D2566
+SSD22D10
+2. USUDR2E 3,00 1400,00 4200,00 10 4620,00
+REDRER
+UER,32ER,
+3. DD 1,00 E 217,00 217,00 10 238,70
+D3.4
+8110
+4. D07907 3,00 159,99 479,97 10 527,97
+3.40250
+46
+5. S 2,00 E 390,00 780,00 10 858,00
+133DR
+955.25
+SUR
+10 6236,77 623,68 6860,45
+$6236,77 $623,68 $6860,45
+--- VARIANT ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+Seller: Client:
+Fitzpatrick and Sons Duncan PLC
+00480 Cook Cove Unit 8799 Box 0703
+Spencerport, UT 12036 DPO AP 81970
+Tax Id: 998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. HP Desktop Computer PC [] 4,00 each 139,95 559,80 10% 615,78
+Core i5 16GB 2TB HD 256GB
+SSD 22" LCD [] Windows 10
+2. CUSTOM BUILT AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER GAMING
+COMPUTER , 32 GB RAM,
+3. Fast Dell Optiplex Desktop PC 1,00 each 217,00 217,00 10% 238,70
+Computer Dual Core 3.4Ghz
+8GB 1TB Win 10 Pro WIFI
+
+ER GAMING
+COMPUTER , 32 GB RAM,
+3. Fast Dell Optiplex Desktop PC 1,00 each 217,00 217,00 10% 238,70
+Computer Dual Core 3.4Ghz
+8GB 1TB Win 10 Pro WIFI
+4. Dell Optiplex 790 Computer i7 3,00 each 159,99 479,97 10% 527,97
+@ 3.40 Ghz Quad Core 250GB
+4GB Working
+5. Vintage Microsolutions Pentium 2,00 each 390,00 780,00 10% 858,00
+133mhz Desktop Tower PC
+Windows 95 5.25 Floppy
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 6 236,77 623,68 6 860,45
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+DSSU 03032012
+S D
+00480 U8799R0703
+S,U12036 D81970
+99899.5253 91182.7132
+E92R73499358975916
+ES
+.D U S
+1. D 4,00 E 139,95 559,80 10 615,78
+51621RD2566R
+SSD22D10
+2. USUDR2E 3,00 1400,00 4200,00 10 4620,00
+REDRER
+UER,32R,
+3. DDR 1,00 217,00 217,00 10 238,70
+D3.4
+81110
+4. D7907 3,00 159,99 479,97 10 527,97
+3.40250
+46
+5. SR 2,00 E 390,00 780,00 10 858,00
+133DS
+955.25
+SUR
+10 6236,77 623,68 6860,45
+$6236,77 $623,68 $6860,45
+--- VARIANT ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+
+780,00 10 858,00
+133DS
+955.25
+SUR
+10 6236,77 623,68 6860,45
+$6236,77 $623,68 $6860,45
+--- VARIANT ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+—___] Seller: Client:
+Fitzpatrick and Sons Duncan PLC
+00480 Cook Cove Unit 8799 Box 0703
+Spencerport, UT 12036 DPO AP’ 81970
+Tax Id: 998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. HP Desktop Computer Pe] 4,00 ‘ach 139;95 559/80 10% 615,78
+Corei5 1OGB’21B HD. 2566B
+SSD:22" LED] Windows 10
+2. CUSTOM BUILT AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER. GAMING
+COMPUTER.,.32 GB RAM,
+3. Fast Dell Optiplex Desktop PE 1,00 each 217,00 217400 10%: 238,70
+8G6B LIB Win LO.Pro WIFI
+4. Dell Optiplex 790 Computer i7 3,00 each 159,99 479,97 10% 527,97
+@.3.40 Ghz Quad. Core 250GB
+4GB Working
+5.  Winkage-Microsolutions Pentium 2,00  éach 390;00 780/00 10%: 858,00
+I3smhzabesktop Tower Pe:
+WindoWws(95: 5:25 Floppy
+_] SUMMARY
+VAT [%] Net worth VAT Gross worth
+
+solutions Pentium 2,00  éach 390;00 780/00 10%: 858,00
+I3smhzabesktop Tower Pe:
+WindoWws(95: 5:25 Floppy
+_] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 6 236,77 623,68 6 860;45
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+D 03032012
+S D
+004800 U8799R0703
+S,U12036 D81970
+998995253 091182.7132
+R92R73499358975916
+.D U
+1.DESE 4,00 13995 55980 10 615,78
+516R21ED.2566R
+SSD22ED10
+2.USUDR2E 3,00 1400,00 4200,00 10 4620,00
+REDRRER.
+UER.,.32R,
+3.DDE 1,00 217,00 217400 10 238,70
+86E1ER£0.RR
+4.D7907 3,00 159,99 479,97 10 527,97
+.3.40.2506
+46E
+5.SS 2,00€4 390,00 78000 10, 858,00
+13SERE
+95525E
+SUR
+10 6236,77 623,68 686045
+$6236,77 $623,68 $6860,45
+--- VARIANT ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+Seller: Client:
+Fitzpatrick and Sons Duncan PLC
+00480 Cook Cove Unit 8799 Box 0703
+Spencerport, UT 12036 DPO AP 81970
+Tax Id: 998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+
+PO AP 81970
+Tax Id: 998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. HP Desktop Computer PC J] 4,00 each 139,95 559,80 10% 615,78
+Core i5 16GB 2TB HD 256GB
+SSD 22" LCD J Windows 10
+2. CUSTOM BUILT AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER GAMING
+COMPUTER , 32 GB RAM,
+3. Fast Dell Optiplex Desktop PC 1,00 each 217,00 217,00 10% 238,70
+Computer Dual Core 3.4Ghz
+8GB 1TB Win 10 Pro WIFI
+4. Dell Optiplex 790 Computer i7 3,00 each 159,99 479,97 10% 527,97
+@ 3.40 Ghz Quad Core 250GB
+4GB Working
+5. Vintage Microsolutions Pentium 2,00 each 390,00 780,00 10% 858,00
+133mhz Desktop Tower PC
+Windows 95 5.25 Floppy
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 6 236,77 623,68 6 860,45
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+DS 03032012
+S D
+00480 U8799R0703
+S,U12036 D81970
+998995253 911827132
+E92RR73499358975916
+ES
+.D U S
+1. D 4,00 139,95 559,80 10 615,78
+5162D256
+SSD22D10
+
+S 03032012
+S D
+00480 U8799R0703
+S,U12036 D81970
+998995253 911827132
+E92RR73499358975916
+ES
+.D U S
+1. D 4,00 139,95 559,80 10 615,78
+5162D256
+SSD22D10
+2. USUDR2E 3,00 1400,00 4200,00 10 4620,00
+REDRER
+UER,32ER,
+3. DDR 1,00 217,00 217,00 10 238,70
+D3.4
+86110
+4. D7907 3,00 159,99 479,97 10 527,97
+3.40250
+46
+5. 2,00 390,00 780,00 10 858,00
+133D
+955.25
+SUR
+10 6236,77 623,68 6860,45
+$6236,77 $623,68 $6860,45
+--- VARIANT ---
+Invoice no: 12847181
+Date of issue: 03/03/2012
+Seller: Client:
+Fitzpatrick and Sons Duncan PLC
+00480 Cook Cove Unit 8799 Box 0703
+Spencerport, UT 12036 DPO AP 81970
+Tax Id: 998-99-5253 Tax Id: 911-82-7132
+IBAN: GB92PBPQ73499358975916
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross |
+worth |
+1. HP Desktop Computer PC [] 4,00 each 139,95 559,80 10% 615,78
+Core i5 16GB 2TB HD 256GB
+SSD 22" LCD [] Windows 10
+2. CUSTOM BUILT AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER GAMING
+COMPUTER , 32 GB RAM,
+
+B 2TB HD 256GB
+SSD 22" LCD [] Windows 10
+2. CUSTOM BUILT AMD RYZEN 3,00 each 1 400,00 4 200,00 10% 4 620,00
+THREADRIPPER GAMING
+COMPUTER , 32 GB RAM,
+3. Fast Dell Optiplex Desktop PC 1,00 each 217,00 217,00 10% 238,70
+Computer Dual Core 3.4Ghz
+8GB 1TB Win 10 Pro WIFI
+4. Dell Optiplex 790 Computer i7 3,00 each 159,99 479,97 10% 527,97
+@ 3.40 Ghz Quad Core 250GB
+4GB Working
+5. Vintage Microsolutions Pentium 2,00 each 390,00 780,00 10% 858,00
+133mhz Desktop Tower PC
+Windows 95 5.25 Floppy
+SUMMARY
+VAT [%] Net worth VAT Gross worth |
+10% 6 236,77 623,68 6 860,45
+Total $ 6 236,77 $ 623,68 $ 6 860,45
+--- VARIANT ---
+12847181
+DS 03032012
+S.
+2S DE
+00480 U8799R0703
+S,U12036 D81970
+998995253 911827132
+E92R73499358975916
+ES
+.D U
+1. D 4,00 E 139,95 559,80 10 615,78
+51621RD2566E
+SSD22D10
+2. USUDR2E 3,00 1400,00 4200,00 10 4620,00
+REDRER
+UER,32ER,
+3.DDE 1,00 217,00 217,00 10 238,70
+D3.4
+861110R
+4. D07907 3,00 159,99 479,97 10 527,97
+3.40250
+46
+5. 2,00 E 390,00 780,00 10 858,00
+133DS€
+955.25
+SUR
+
+3.DDE 1,00 217,00 217,00 10 238,70
+D3.4
+861110R
+4. D07907 3,00 159,99 479,97 10 527,97
+3.40250
+46
+5. 2,00 E 390,00 780,00 10 858,00
+133DS€
+955.25
+SUR
+10 6236,77 623,68 6860,45
+$6236,77 $623,68 $6860,45
+--- END FILE: batch1-0002.jpg ---
+
+--- BEGIN FILE: batch1-0004.jpg ---
+Invoice no: 16273983
+Date of issue: 04/01/2017
+| Seller: Client:
+Reyes, Hollowey“and Lee Castillo LLC
+38676 Johnson Burg Suite 666 70391. Kelsey Terrace
+West Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id:'909-83-7738 Tax Id: 901-88-0463
+IBAN: GB96VWUL52026848004193
+No. Description Qiy UM Net price Networth VAT [%] Gross
+worth
+erochet Rug Carpet Mat 97%
+| aemlic S%-ine Floor Decor
+2. Rug. White Morocean.Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain:Trellis:Shag Area:.Rug
+Authentic Handmade Carpet
+3. Abstract Living Room€arpet 100 seach 24,01 24,01 10% 26,41,
+Bedside Avea‘RugEloor Mats
+4, Leopard Printed Rug Skin Mat. T,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur-Animals: Area
+Rugs Home Carpets
+5. he Exquisite DuyablesFoct 200 each 15,57 31,14 10% 34,25,
+Cloth Christinas Carpet xnias
+VAT [%] Net worth VAT Gross worth
+| 10% 744,60 FAAC 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DSSU 04012017
+R,
+38676RS666 70391.
+R,SD02588 ,41740
+90983.7738 901880463
+
+744,60 FAAC 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DSSU 04012017
+R,
+38676RS666 70391.
+R,SD02588 ,41740
+90983.7738 901880463
+R96U52026848004193
+.D U
+R97
+SDE
+2.R.. 2,00 245,00 490,00 10 539,00
+.S.RU
+3.R€ 100 24,01 24,01 10 26,41,
+RRE
+4,RS. ,00 19,49 19,49 10 21,44
+RS
+5.ED 200 15,57 31,14 10 34,25,
+€€E
+, 10 744,60 4 819,06
+$744,60 $74,46 $819,06
+--- VARIANT ---
+Invoice no: 16273983
+Date of issue: 04/01/2017
+Seller: Client:
+Reyes, Holloway and Lee Castillo LLC
+38676 Johnson Burg Suite 666 70391 Kelsey Terrace
+West Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id: 909-83-7738 Tax Id: 901-88-0463
+IBAN: GB96VWUL52026848004193
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Handmade Thick round warm 4,00 each 44,99 179,96 10% 197,96
+crochet Rug Carpet Mat 97%
+acrylic 3% me Floor Decor
+2. Rug White Moroccan Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain Trellis Shag Area Rug
+Authentic Handmade Carpet
+
+at 97%
+acrylic 3% me Floor Decor
+2. Rug White Moroccan Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain Trellis Shag Area Rug
+Authentic Handmade Carpet
+3. Abstract Living Room Carpet 1,00 each 24,01 24,01 10% 26,41
+Home Decor Nordic Style
+Bedside Area Rug Floor Mats
+4. Leopard Printed Rug Skin Mat 1,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur Animals Area
+Rugs Home Carpets
+5. lpc Exquisite Durable Foot 2,00 each 15,57 31,14 10% 34,25
+Cloth Christmas Carpet Xmas
+Cushion for Kitchen
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 744,60 74,46 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DSS. 04012017
+R,
+38676S666 70391
+R,SD02588 ,41740
+90983.7738 901880463
+96U52026848004193
+ES
+.D U S
+1. 4,00 E 44,99 179,96 10 197,96
+R97
+3D
+2. R 2,00 245,00 490,00 10 539,00
+SR
+3. R 1,00 24,01 24,01 10 26,41
+DS
+RE
+4. RS 1,00 19,49 19,49 10 21,44
+5. 1ED 2,00 15,57 31,14 10 34,25
+SUR
+10 744,60 74,46 819,06
+$744,60 $74,46 $819,06
+--- VARIANT ---
+Invoice no: 16273983
+
+RS 1,00 19,49 19,49 10 21,44
+5. 1ED 2,00 15,57 31,14 10 34,25
+SUR
+10 744,60 74,46 819,06
+$744,60 $74,46 $819,06
+--- VARIANT ---
+Invoice no: 16273983
+Date of issue: 04/01/2017
+Seller: Client:
+Reyes, Holloway and Lee Castillo LLC
+38676 Johnson Burg Suite 666 70391 Kelsey Terrace
+West Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id: 909-83-7738 Tax Id: 901-88-0463
+IBAN: GB96VWUL52026848004193
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+L. Handmade Thick round warm 4,00 each 44,99 179,96 10% 197,96
+crochet Rug Carpet Mat 97%
+acrylic 3% me Floor Decor
+2. Rug White Moroccan Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain Trellis Shag Area Rug
+Authentic Handmade Carpet
+3. Abstract Living Room Carpet 1,00 each 24,01 24,01 10% 26,41
+Home Decor Nordic Style
+Bedside Area Rug Floor Mats
+4, Leopard Printed Rug Skin Mat 1,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur Animals Area
+Rugs Home Carpets
+5. lpc Exquisite Durable Foot 2,00 each 15:57 31,14 10% 34,25
+
+kin Mat 1,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur Animals Area
+Rugs Home Carpets
+5. lpc Exquisite Durable Foot 2,00 each 15:57 31,14 10% 34,25
+Cloth Christmas Carpet Xmas
+Cushion for Kitchen
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 744,60 74,46 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DSS 04012017
+R,
+38676SS666 70391
+R,SD02588 ,41740
+90983.7738 0901880463
+E96U52026848004193
+ES
+.D U S
+. 4,00 E 44,99 179,96 10 197,96
+R97
+3D
+2. R 2,00 245,00 490,00 10 539,00
+SR
+3. R 1,00 24,01 24,01 10 26,41
+DS
+4, RS 1,00 E 19,49 19,49 10 21,44
+5. ED 2,00 E 1557 31,14 10 34,25
+SUR
+10 744,60 74,46 819,06
+$744,60 $74,46 $819,06
+--- VARIANT ---
+Invoice no: 16273983
+Date of issue: 04/01/2017
+|] Seller: Client:
+Reyes, Holloway and Lee Castillo LLC
+38676. Johnson Burg Suite 666 70391 Kelsey Terrace
+West Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id: 909-83-7738 Tax Id: 901-88-0463
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+
+st Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id: 909-83-7738 Tax Id: 901-88-0463
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. = Haridmade Thick roundiwarm 4,00 ‘each 44599 179,96 10% 197,96
+crochet Rug Carpet Mat 97%
+2. Rug White Moroccan Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain Trellis Shag Area: Rug
+Authentic: Nandmade Carpet
+3. Abstract Living Room€arpet 1,00 each 24/01 24,01 10% 26,41,
+Home Decor Nordic Style
+Bedside Area:Rug-Floor Mats
+4, Leopard Printed Rug Skin Mat 1,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur Animals: Area
+Rugs Home Carpets
+5. pe Exquisite/DurablesFoot 2,00 ach 15,57 31,14 10%: 34,25:
+Cloth Christmas Carpet Xtitas
+__] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 744,60 74,46 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DU 04012017
+R,
+38676.RS666 70391
+R,SD02588 ,141740
+909837738 901880463
+.D U
+1. 4,00 44599 179,96 10 197,96
+RU97
+2.R 2,00 245,00 490,00 10 539,00
+SR
+3.R€ 1,00 24,01 24,01 10 26,41,
+DES
+RR
+
+02588 ,141740
+909837738 901880463
+.D U
+1. 4,00 44599 179,96 10 197,96
+RU97
+2.R 2,00 245,00 490,00 10 539,00
+SR
+3.R€ 1,00 24,01 24,01 10 26,41,
+DES
+RR
+4, RS 1,00 19,49 19,49 10 21,44
+5.UED 2,00€ 15,57 31,14 10 34,25
+ES
+SUR
+10 744,60 74,46 819,06
+$744,60 $74,46 $819,06
+--- VARIANT ---
+Invoice no: 16273983
+Date of issue: 04/01/2017
+Seller: Client:
+Reyes, Holloway and Lee Castillo LLC
+38676 Johnson Burg Suite 666 70391 Kelsey Terrace
+West Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id: 909-83-7738 Tax Id: 901-88-0463
+IBAN: GB96VWUL52026848004193
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1, Handmade Thick round warm 4,00 each 44,99 179,96 10% 197,96
+crochet Rug Carpet Mat 97%
+acrylic 3% me Floor Decor
+2. Rug White Moroccan Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain Trellis Shag Area Rug
+Authentic Handmade Carpet
+3. Abstract Living Room Carpet 1,00 each 24,01 24,01 10% 26,41
+Home Decor Nordic Style
+Bedside Area Rug Floor Mats
+
+Area Rug
+Authentic Handmade Carpet
+3. Abstract Living Room Carpet 1,00 each 24,01 24,01 10% 26,41
+Home Decor Nordic Style
+Bedside Area Rug Floor Mats
+4. Leopard Printed Rug Skin Mat 1,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur Animals Area
+Rugs Home Carpets
+5. lpc Exquisite Durable Foot 2,00 each 15,57 31,14 10% 34,25
+Cloth Christmas Carpet Xmas
+Cushion for Kitchen
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 744,60 74,46 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DS 04012017
+R,
+38676S666 70391
+R,SD02588 ,741740
+90983.7738 901880463
+R96U52026848004193
+ES
+.D U S
+1, 4,00 44,99 179,96 10 197,96
+R97
+3D
+2. R 2,00 245,00 490,00 10 539,00
+SR
+3. R 1,00 24,01 24,01 10 26,41
+DS
+4. RS 1,00 E 19,49 19,49 10 21,44
+5. 1ED 2,00 15,57 31,14 10 34,25
+SUR
+10 744,60 74,46 819,06
+$744,60 $74,46 $819,06
+--- VARIANT ---
+Invoice no: 16273983
+Date of issue: 04/01/2017
+Seller: Client:
+Reyes, Holloway and Lee Castillo LLC
+38676 Johnson Burg Suite 666 70391 Kelsey Terrace
+
+Invoice no: 16273983
+Date of issue: 04/01/2017
+Seller: Client:
+Reyes, Holloway and Lee Castillo LLC
+38676 Johnson Burg Suite 666 70391 Kelsey Terrace
+West Rebeccamouth, SD 02588 Garcialand, VT 41740
+Tax Id: 909-83-7738 Tax Id: 901-88-0463
+IBAN: GB96VWUL52026848004193
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross |
+worth |
+L Handmade Thick round warm 4,00 each 44,99 179,96 10% 197,96
+crochet Rug Carpet Mat 97%
+acrylic 3% me Floor Decor
+2. Rug White Moroccan Beni 2,00 each 245,00 490,00 10% 539,00
+Ourain Trellis Shag Area Rug
+Authentic Handmade Carpet
+3. Abstract Living Room Carpet 1,00 each 24,01 24,01 10% 26,41
+Home Decor Nordic Style
+Bedside Area Rug Floor Mats
+4. Leopard Printed Rug Skin Mat 1,00 each 19,49 19,49 10% 21,44
+Leather Faux Fur Animals Area
+Rugs Home Carpets
+5. 1pe Exquisite Durable Foot 2,00 each 15,57 31,14 10% 34,25
+Cloth Christmas Carpet Xmas
+Cushion for Kitchen
+SUMMARY
+VAT [%] Net worth VAT Gross worth |
+10% 744,60 74,46 819,06
+
+t 2,00 each 15,57 31,14 10% 34,25
+Cloth Christmas Carpet Xmas
+Cushion for Kitchen
+SUMMARY
+VAT [%] Net worth VAT Gross worth |
+10% 744,60 74,46 819,06
+Total $ 744,60 $ 74,46 $ 819,06
+--- VARIANT ---
+16273983
+DS 04012017
+R,
+38676S666 70391
+R,SD02588 ,41740
+90983.7738 901880463
+96U52026848004193
+ES
+.D U
+0 4,00 E 44,99 179,96 10 197,96
+R97
+3,D
+2. R 2,00 245,00 490,00 10 539,00
+SR
+3.R0 1,00 24,01 24,01 10 26,41
+DS
+4. RS 1,00 19,49 19,49 10 21,44
+5. 1ED 2,00 15,57 31,14 10 34,25
+SUR
+10 744,60 74,46 819,06
+$744,60 $74,46 $819,06
+--- END FILE: batch1-0004.jpg ---
+
+--- BEGIN FILE: batch1-0003.jpg ---
+Invoice mo: 19471831
+Date of issue: 04/09/2014
+—— Seller: Client:
+Palmer Ltd. Rios, Oneill and.Rowe
+9790 Bauer Hills.Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD, 32497 Buckleyland,. LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+__) ITEMS
+No.  Déscription Qty UM Net price Net worth VAT [%] Gross
+worth
+1, 15°05" White Decorative. 300 each 64577 = (1.9873 mo% 213104
+Marquetery Patio Décor
+Pietra Dura: Birds Inlay Art
+Furniture. Decors B444-
+VAT [%] Net worth VAT Gross worth
+Total $ 40 677,81 $ 4 067,78 $ 44.745,59
+--- VARIANT ---
+19471831
+DS 04092014
+. R,,0.R
+9790...146 3571
+S,SD,32497 ,.97688
+924711106 922725979
+ES
+.D€S U
+1,1505D. 300 645771,.9873 1213104
+RD
+DR
+.DR444.
+$40677,81 $4067,78 $44.745,59
+--- VARIANT ---
+Invoice no: 19471831
+Date of issue: 04/09/2014
+Seller: Client:
+Palmer Ltd Rios, Oneill and Rowe
+9790 Bauer Hills Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD 32497 Buckleyland, LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+IBAN: GBO5YUTG50853913677557
+
+Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD 32497 Buckleyland, LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+IBAN: GBO5YUTG50853913677557
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. 15"x15" White Decorative 3,00 each 645,77 1 937,31 10% 2 131,04
+Coffee Table Top Lapis Lazuli
+Marquetery Patio Décor
+2. 4'x2' Marble Dining Table Top 5,00 each 1 840,10 9 200,50 10% 10 120,55
+Pietra Dura Birds Inlay Art
+Furniture Decors B444
+3. 60 Inches Marble Dinning Table 5,00 each 5 908,00 29 540,00 10% 32 494,00
+Top Hand Inlaid Garden Table
+with Gemstones
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 40 677,81 4 067,78 44 745,59
+Total $ 40 677,81 $ 4 067,78 $ 44 745,59
+--- VARIANT ---
+19471831
+DSS 04092014
+R0,2R
+9790.146 3571
+S,SD32497 ,97688
+924711106 922725979
+05U650853913677557
+ES
+.D U S
+1. 1515D 3,00 E 645,77 1937,31 10 2131,04
+2. 42D 5,00 1840,10 9200,50 10 10120,55
+DR444
+3. 60D 5,00 5908,00 29540,00 10 32494,00
+SUR
+10 40677,81 4067,78 44745,59
+
+0 E 645,77 1937,31 10 2131,04
+2. 42D 5,00 1840,10 9200,50 10 10120,55
+DR444
+3. 60D 5,00 5908,00 29540,00 10 32494,00
+SUR
+10 40677,81 4067,78 44745,59
+$40677,81 $4067,78 $44745,59
+--- VARIANT ---
+Invoice no: 19471831
+Date of issue: 04/09/2014
+Seller: Client:
+Palmer Ltd Rios, Oneill and Rowe
+9790 Bauer Hills Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD 32497 Buckleyland, LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+IBAN: GBO5YUTG50853913677557
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1 15"x15" White Decorative 3,00 each 645,77 1 937,31 10% 2 131,04
+Coffee Table Top Lapis Lazuli
+Marquetery Patio Décor
+2. 4'x2' Marble Dining Table Top 5,00 each 1 840,10 9 200,50 10% 10 120,55
+Pietra Dura Birds Inlay Art
+Furniture Decors B444
+3: 60 Inches Marble Dinning Table 5,00 each 5 908,00 29 540,00 10% 32 494,00
+Top Hand Inlaid Garden Table
+with Gemstones
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 40 677,81 4 067,78 44 745,59
+
+908,00 29 540,00 10% 32 494,00
+Top Hand Inlaid Garden Table
+with Gemstones
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 40 677,81 4 067,78 44 745,59
+Total $ 40 677,81 $ 4 067,78 $ 44 745,59
+--- VARIANT ---
+19471831
+DSS 04092014
+R0,2R
+9790.146 3571
+S,SD32497 R,97688
+924.711106 922.72.5979
+05U650853913677557
+ES
+.D U S
+1 1515D 3,00 E 645,77 1937,31 10 2131,04
+2. 42D 5,00 1840,10 9200,50 10 10120,55
+DR444
+3. 60D 5,00 € 5908,00 29540,00 10 32494,00
+SUR
+10 40677,81 4067,78 44745,59
+$40677,81 $4067,78 $44745,59
+--- VARIANT ---
+Invoice no: 19471831
+Date of issue: 04/09/2014
+|] Seller: Client:
+Palmer Ltd Rios, Oneill and Rowe
+9790 Bauer Hills Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD 32497 Buckleyland, LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+Lk 25%x45" White:Decorative. _ 3,00 ach 645577 1,937;31 10%. 2 131,04.
+Coffee Table top, Lapis.Lazuli
+Manquétery Patio Déeor
+
+orth VAT [%] Gross
+worth
+Lk 25%x45" White:Decorative. _ 3,00 ach 645577 1,937;31 10%. 2 131,04.
+Coffee Table top, Lapis.Lazuli
+Manquétery Patio Déeor
+2. 4'x2" Marble Dining Table Top 5,00 each 1 840,10 9 200,50 10% 10 120,55
+Pietra Dura Birds Inlay Art
+Furniture Decors B444
+3. 60lnches!Matble Dinning Table 5,00 each 5:908)00 29: 540;00 TO%  32/494,00
+Top Hand Inlaid'Garden Table
+with Gemstones:
+|] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 40: 677,81 4 067,78 44 745,59
+Total $ 40 677,81 $ 4 067,78 $ 44 745,59
+--- VARIANT ---
+19471831
+DU 04092014
+R,R
+9790.146 3571
+SR,SD32497 R,97688
+924711106 92272.5979
+.D U
+2545DE. 3,00 645577 1.93731 10. 2131,04.
+1,.
+RD
+2.42D 5,00 1840,10 9200,50 10 10120,55
+DR444
+3.60SD 5,00 590800 29540,00 0327494,00
+SUR
+10 40677,81 067,78 44745,59
+$40677,81 $4067,78 $44745,59
+--- VARIANT ---
+Invoice no: 19471831
+Date of issue: 04/09/2014
+Seller: Client:
+Palmer Ltd Rios, Oneill and Rowe
+9790 Bauer Hills Apt. 146 3571 Tina Trafficway
+
+NT ---
+Invoice no: 19471831
+Date of issue: 04/09/2014
+Seller: Client:
+Palmer Ltd Rios, Oneill and Rowe
+9790 Bauer Hills Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD 32497 Buckleyland, LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+IBAN: GBO5YUTG50853913677557
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. 15"x15" White Decorative 3,00 each 645,77 1 937,31 10% 2 131,04
+Coffee Table Top Lapis Lazuli
+Marquetery Patio Décor
+2. 4'x2' Marble Dining Table Top 5,00 each 1 840,10 9 200,50 10% 10 120,55
+Pietra Dura Birds Inlay Art
+Furniture Decors B444
+3. 60 Inches Marble Dinning Table 5,00 each 5 908,00 29 540,00 10% 32 494,00
+Top Hand Inlaid Garden Table
+with Gemstones
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 40 677,81 4 067,78 44 745,59
+Total $ 40 677,81 $ 4 067,78 $ 44 745,59
+--- VARIANT ---
+19471831
+DS 04092014
+R,2R
+9790..146 3571
+S,SD32497 R,97688
+92471.1106 922725979
+05U650853913677557
+ES
+.D U S
+1. 1515D 3,00 645,77 1937,31 10 2131,04
+
+19471831
+DS 04092014
+R,2R
+9790..146 3571
+S,SD32497 R,97688
+92471.1106 922725979
+05U650853913677557
+ES
+.D U S
+1. 1515D 3,00 645,77 1937,31 10 2131,04
+2. 42D 5,00 1840,10 9200,50 10 10120,55
+DR444
+3. 60D 5,00 E 5908,00 29540,00 10 32494,00
+SUR
+10 40677,81 4067,78 44745,59
+$40677,81 $4067,78 $44745,59
+--- VARIANT ---
+Invoice no: 19471831
+Date of issue: 04/09/2014
+Seller: Client:
+Palmer Ltd Rios, Oneill and Rowe
+9790 Bauer Hills Apt. 146 3571 Tina Trafficway
+South Patriciaton, SD 32497 Buckleyland, LA 97688
+Tax Id: 924-71-1106 Tax Id: 922-72-5979
+IBAN: GBO5YUTG50853913677557
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth |
+1, 15"x15" White Decorative 3,00 each 645,77 1 937,31 10% 2 131,04
+Coffee Table Top Lapis Lazuli
+Marquetery Patio Décor
+2. 4'x2' Marble Dining Table Top 5,00 each 1 840,10 9 200,50 10% 10 120,55
+Pietra Dura Birds Inlay Art
+Furniture Decors B444
+3. 60 Inches Marble Dinning Table 5,00 each 5 908,00 29 540,00 10% 32 494,00
+
+9 200,50 10% 10 120,55
+Pietra Dura Birds Inlay Art
+Furniture Decors B444
+3. 60 Inches Marble Dinning Table 5,00 each 5 908,00 29 540,00 10% 32 494,00
+Top Hand Inlaid Garden Table
+with Gemstones
+SUMMARY
+VAT [%] Net worth VAT Gross worth |
+10% 40 677,81 4 067,78 44 745,59
+Total $ 40 677,81 $ 4 067,78 $ 44 745,59
+--- VARIANT ---
+19471831
+DS 04092014
+R0,02R
+9790..146 3571
+S,SD32497 R,97688
+92471.1106 922.725979
+R05U50853913677557
+ES
+.D U S
+1, 1515D 3,00 E 645,77 1937,31 10 2131,04
+RD
+2. 42D 5,00 1840,10 9200,50 10 10120,55
+DR444
+3. 60D 5,00 5908,00 29540,00 10 32494,00
+SUR
+10 40677,81 4067,78 44745,59
+$40677,81 $4067,78 $44745,59
+--- END FILE: batch1-0003.jpg ---
+
+--- BEGIN FILE: batch1-0001.jpg ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and. Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+Lake Daniellefurt,. IN 57228 North Douglas, AZ 95355
+Tax Id: 945-82-2137 Tax Id: 942-80-0517
+IBAN: GB75MCRLO06841367619257
+ITEMS
+No. Description Qty UM Net price Networth VAT [%] Gross
+worth
+| 2. GEBARANGE! Fast Dell Desktop 3,00 Sach 209500 62700 10%. 689,70
+| WINDOWS*10.4/3/16GB RAM
+2. HP TS20 THIA‘Cliént Computer 5,00 each 37,75 188,75 10% 207,63
+AMD GX-212)C 1.2GHz4GB RAM
+TESTED !JREAD, BELOW!!
+| 3, gaminggpedesktopscomputer 1,00 each 400,00 400,00 10% 440,00
+4,  12¢€oté Gairihg Computer 3,00 each 464,89 1 394,67 10% 1534,14
+Desktop: PC Tower Affordable
+GAMING PE 8GB.AMD Vega RGB
+5. Custom Build Dell Optiplex2020 500 each 221,99 1. 109,05 10% 1.220,95,
+MP 1545703.206Hz Desktop
+Computenec
+6.  Dell.Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Coré i7 3.4GHz T6GB
+2TB.HD Windows 10 Pro:
+
+.206Hz Desktop
+Computenec
+6.  Dell.Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Coré i7 3.4GHz T6GB
+2TB.HD Windows 10 Pro:
+Z. Dell Core2 Duo Desktop: 500 €acl 168;00 840/00 10%, ‘924,00,
+Computer | Windows. XP/Pre ||
+4GB | S00GB
+VAT [%] Net worth VAT Gross worth
+Total $5 640,17 $ 564,02 $ 6 204,19
+--- VARIANT ---
+51109338
+D 04132013
+58861 8012SS.455
+D,.57228 DS,295355
+94582.2137 942800517
+RE75R06841367619257
+ES
+.D U S
+2.EERESRDD 3,00S 209500 62700 10. 689,70
+, DS10.43166RR
+2.7S20R 5,00 37,75 188,75 10 207,63
+D2121.2646RR
+ESEDRED,E
+3, 1,00 400,00 400,00 10 440,00
+4,12€0 3,00 464,89 1394,67 101534,14
+E8E.DRE
+5.D2020500 221,99 1.109, 10$1.220,95,
+1545703.206DS
+6.D.990 4,00 269,95 1079,80 10 1187,78
+73.46
+27R.D10R
+7.DE2DDES. 500€ 16800 84000 10, 924,00,
+468S006R
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+
+voice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+Lake Daniellefurt, IN 57228 North Douglas, AZ 95355
+Tax Id: 945-82-2137 Tax Id: 942-80-0517
+IBAN: GB75MCRL06841367619257
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. CLEARANCE! Fast Dell Desktop 3,00 each 209,00 627,00 10% 689,70
+Computer PC DUAL CORE
+WINDOWS 10 4/8/16GB RAM
+2. HP T520 Thin Client Computer 5,00 each 37,75 188,75 10% 207,63
+AMD GX-212JC 1.2GHz 4GB RAM
+TESTED !!READ BELOW!!
+3. gaming pc desktop computer 1,00 each 400,00 400,00 10% 440,00
+4. 12-Core Gaming Computer 3,00 each 464,89 1 394,67 10% 1 534,14
+Desktop PC Tower Affordable
+GAMING PC 8GB AMD Vega RGB
+5. Custom Build Dell Optiplex 9020 5,00 each 221,99 1 109,95 10% 1 220,95
+MT i5-4570 3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+2TB HD Windows 10 Pro
+
+3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+2TB HD Windows 10 Pro
+7. Dell Core 2 Duo Desktop 5,00 each 168,00 840,00 10% 924,00
+Computer | Windows XP Pro |
+4GB | 500GB
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 5 640,17 564,02 6 204,19
+Total $ 5 640,17 $ 564,02 $ 6 204,19
+--- VARIANT ---
+51109338
+DS. 04132013
+58861 8012SS.455
+D,57228 D,295355
+945822137 94280.0517
+E75R06841367619257
+ES
+.D U S
+1. EREDD 3,00 E 209,00 627,00 10 689,70
+DURE
+DS104816R
+2. 7520 5,00 37,75 188,75 10 207,63
+D.2121.24R
+ESEDREDRE
+3. 1,00 400,00 400,00 10 440,00
+4. 12 3,00 E 464,89 1394,67 10 1534,14
+DR
+8DR
+5. D9020 5,00 E 221,99 1109,95 10 1220,95
+545703.20D
+6. D990 4,00 269,95 1079,80 10 1187,78
+73.416
+2D10
+7. D2DD 5,00 168,00 840,00 10 924,00
+4500
+SUR
+10 5640,17 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+
+6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+Lake Daniellefurt, IN 57228 North Douglas, AZ 95355
+Tax Id: 945-82-2137 Tax Id: 942-80-0517
+IBAN: GB75MCRL0684136/7619257
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+L. CLEARANCE! Fast Dell Desktop 3,00 each 209,00 627,00 10% 689,70
+Computer PC DUAL CORE
+WINDOWS 10 4/8/16GB RAM
+2. HP 1520 Thin Client Computer 5,00 each 37,15 188,75 10% 207,63
+AMD GX-212JC 1.2GHz 4GB RAM
+TESTED !!READ BELOW!!
+3. gaming pc desktop computer 1,00 each 400,00 400,00 10% 440,00
+4. 12-Core Gaming Computer 3,00 each 464,89 1 394,67 10% 1 534,14
+Desktop PC Tower Affordable
+GAMING PC 8GB AMD Vega RGB
+5: Custom Build Dell Optiplex 9020 5,00 each 221,99 1 109,95 10% 1 220,95
+MT 15-4570 3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+
+5,00 each 221,99 1 109,95 10% 1 220,95
+MT 15-4570 3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+2TB HD Windows 10 Pro
+7. Dell Core 2 Duo Desktop 5,00 each 168,00 840,00 10% 924,00
+Computer | Windows XP Pro |
+4GB | 500GB
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 5 640,17 564,02 6 204,19
+Total $ 5 640,17 $ 564,02 $ 6 204,19
+--- VARIANT ---
+51109338
+DSU. 04132013
+58861 8012SSU.455
+D,57228 D,295355
+945822137 94280.0517
+E75R06841367619257
+ES
+.D U
+. EREDD 3,00 E 209,00 627,00 10 689,70
+RDURE
+DS104816R
+2. 1520 5,00 37,15 188,75 10 207,63
+D2121.24R
+ESEDREDE
+3. 1,00 400,00 400,00 10 440,00
+4. 12 3,00 464,89 1394,67 10 1534,14
+8DR
+5 D09020 5,00 221,99 1109,95 10 1220,95
+1545703.20D
+6. D990 4,00 E 269,95 1079,80 10 1187,78
+73.4166
+21D10
+7. D2DD 5,00 168,00 840,00 10 924,00
+46500
+SUR
+10 5640,17 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+
+168,00 840,00 10 924,00
+46500
+SUR
+10 5640,17 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+| Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+Lake Daniellefurt, IN 57228 North Douglas, AZ 95355
+Tax Id: 945-82-2137 Tax Id: 942-80-0517
+IBAN: GB75MCRL06841367619257
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1.  GEEARANGE! Fast Dell Désktep. 3,00 ach 20900 627,00 10%. 689,70
+Computer.PC DUAL CORE
+WINDOWS#10:4/8/6GB RAM)
+2. HP 7520 Thin Client.Computer 5,00 each 37,75 188,75 10% 207,63
+AMD GX-212JC 1.2GHz 4GB RAM
+TESTED !!READ BELOW!
+3. gaming pedesktopcomputer 1,00 each 400,00 A000 10%: ‘AAO ,00
+4,  12-Core Gaming Computer 3,00 each 464,89 1 394,67 10% 1 534,14
+Desktop:PC Tower Affordable
+GAMING PC 8GB.AMD Vega RGB
+MT'15#457023.20GHzZ Desktop;
+Computer. PC
+6.  Dell.Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+
+ga RGB
+MT'15#457023.20GHzZ Desktop;
+Computer. PC
+6.  Dell.Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+2TB.HD Windows 10 Pro
+Z Delt€ore2 Due Desktop 500 each 168/00 840,00 10%; ‘924,00:
+Computer [Windows XP’Pro |
+4GB |'S00GB
+—___] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 5 C4017 564,02 6: 204;19
+Total $ 5 640,17 $ 564,02 $ 6 204,19
+--- VARIANT ---
+51109338
+DS. 04132013
+58861 8012SSU.455
+D,57228 D,295355
+945.822137 942800517
+E75R06841367619257
+.D U
+1.€EEREDD. 3,00 20900 627,00 10. 689,70
+.DURE
+DS10.4866RR
+2.7520. 5,00 37,75 188,75 10 207,63
+D212€1.2246ER
+ESEDREDE
+3. 1,00 400,00 4D000 10 0,00
+4,12€ 3,00 464,89 1394,67 10 1534,14
+E86E.DRE
+154457023.206DS
+.2
+6.D.990 4,00 269,95 1079,80 10 1187,78
+73.416E
+21R.D10
+D€2DDE 500€ 16800 840,00 10, 924,00.
+46RS00E
+SUR
+10 54017 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+
+6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+Lake Daniellefurt, IN 57228 North Douglas, AZ 95355
+Tax Id: 945-82-2137 Tax Id: 942-80-0517
+IBAN: GB75MCRL06841367619257
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. CLEARANCE! Fast Dell Desktop 3,00 each 209,00 627,00 10% 689,70
+Computer PC DUAL CORE
+WINDOWS 10 4/8/16GB RAM
+2. HP T520 Thin Client Computer 5,00 each 37,75 188,75 10% 207,63
+AMD GX-212JC 1.2GHz 4GB RAM
+TESTED !!READ BELOW!!
+3. gaming pc desktop computer 1,00 each 400,00 400,00 10% 440,00
+4. 12-Core Gaming Computer 3,00 each 464,89 1 394,67 10% 1 534,14
+Desktop PC Tower Affordable
+GAMING PC 8GB AMD Vega RGB
+5. Custom Build Dell Optiplex 9020 5,00 each 221,99 1 109,95 10% 1 220,95
+MT i5-4570 3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+
+5,00 each 221,99 1 109,95 10% 1 220,95
+MT i5-4570 3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+2TB HD Windows 10 Pro
+7. Dell Core 2 Duo Desktop 5,00 each 168,00 840,00 10% 924,00
+Computer | Windows XP Pro |
+4GB | 500GB
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 5 640,17 564,02 6 204,19
+Total $ 5 640,17 $ 564,02 $ 6 204,19
+--- VARIANT ---
+51109338
+D. 04132013
+58861 8012SSU.455
+D,57228 D,295355
+945822137 942800517
+R75R06841367619257
+ES
+.D U S
+1. EREDD 3,00 209,00 627,00 10 689,70
+DURE
+DS104816ER
+2. 7520 5,00 37,75 188,75 10 207,63
+D.2121.224ER
+ESEDREDE
+3. 1,00 400,00 400,00 10 440,00
+4. 12 3,00 464,89 1394,67 10 1534,14
+8DR
+5. D9020 5,00 221,99 1109,95 10 1220,95
+1545703.20D
+6. D990 4,00 E 269,95 1079,80 10 1187,78
+73.416
+2D10
+7. D2DD 5,00 168,00 840,00 10 924,00
+4500
+SUR
+10 5640,17 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+
+10 924,00
+4500
+SUR
+10 5640,17 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- VARIANT ---
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Client:
+Andrews, Kirby and Valdez Becker Ltd
+58861 Gonzalez Prairie 8012 Stewart Summit Apt. 455
+Lake Daniellefurt, IN 57228 North Douglas, AZ 95355
+Tax Id: 945-82-2137 Tax Id: 942-80-0517
+IBAN: GB75MCRL06841367619257
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross |
+worth |
+1, CLEARANCE! Fast Dell Desktop 3,00 each 209,00 627,00 10% 689,70
+Computer PC DUAL CORE
+WINDOWS 10 4/8/16GB RAM
+2. HP T520 Thin Client Computer 5,00 each 37,75 188,75 10% 207,63
+AMD GX-212JC 1.2GHz 4GB RAM
+TESTED !!READ BELOW!!
+3. gaming pc desktop computer 1,00 each 400,00 400,00 10% 440,00
+4. 12-Core Gaming Computer 3,00 each 464,89 1 394,67 10% 1 534,14
+Desktop PC Tower Affordable
+GAMING PC 8GB AMD Vega RGB
+5. Custom Build Dell Optiplex 9020 5,00 each 221,99 1 109,95 10% 1 220,95
+MT i5-4570 3.20GHz Desktop
+Computer PC
+
+ffordable
+GAMING PC 8GB AMD Vega RGB
+5. Custom Build Dell Optiplex 9020 5,00 each 221,99 1 109,95 10% 1 220,95
+MT i5-4570 3.20GHz Desktop
+Computer PC
+6. Dell Optiplex 990 MT Computer 4,00 each 269,95 1 079,80 10% 1 187,78
+PC Quad Core i7 3.4GHz 16GB
+2TB HD Windows 10 Pro
+7. Dell Core 2 Duo Desktop 5,00 each 168,00 840,00 10% 924,00
+Computer | Windows XP Pro |
+4GB | 500GB
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 5 640,17 564,02 6 204,19
+Total $ 5 640,17 $ 564,02 $ 6 204,19 |
+--- VARIANT ---
+51109338
+D 04132013
+S.
+58861 8012SS.455
+D,57228 D,295355
+945822137 0942800517
+E75R06841367619257
+ES
+.D U
+1, EREDD 3,00 E 209,00 627,00 10 689,70
+DURE
+DS104816R
+2. 7520 5,00 37,75 188,75 10 207,63
+D.2121.24RR
+ESED1REDE
+3. 1,00 400,00 400,00 10 440,00
+4. 12. 3,00 464,89 1394,67 10 1534,14
+8DR
+5. D09020 5,00 221,99 1109,95 10 1220,95
+545703.20D
+6. D0990 4,00 269,95 1079,80 10 1187,78
+73.4166
+2D10
+7. D2DD 5,00 168,00 840,00 10 924,00
+46500
+SUR
+10 5640,17 564,02 6204,19
+$5640,17 $564,02 $6204,19
+--- END FILE: batch1-0001.jpg ---
+
+--- BEGIN FILE: batch1-0501.jpg ---
+Invoice no: 18999056
+Date of issue: 07/29/2011
+Wood-Kim Thompson. PLE
+8881 Nicholas.Grove 810 Adkins Canyon
+West. Andrewshire, WA.71685 Kristinton, ND 66973,
+Tax Id:'900-76-1437 Tax ld: 934-91-7704
+IBAN: GB96KZTB85221072973831
+—___] ITEMS
+No. Déscription Qty UM Net price Networth VAT [%] Gross
+worth
+1, NINTENDO 64.CONSOLE Plus 2 3,00 ach 49;99 149,97 10% 164,97
+GAMES Barely.Played With in
+PARTIALJORIGINAL BOX.
+VAT [%I] Net worth VAT Gross worth
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DS 07292011
+0 .E
+8881. 810
+.S,.71685 ,D66973,
+900761437 934.917704
+R9621R85221072973831
+ES
+.D U
+1,ED64.€SE2 3,002 4999 149,97 10 164,97
+ES.R
+RRR.
+1 E
+$149,97 $15,00 $164,97
+--- VARIANT ---
+Invoice no: 18999056
+Date of issue: 07/29/2011
+Seller: Client:
+Wood-Kim Thompson PLC
+8881 Nicholas Grove 810 Adkins Canyon
+West Andrewshire, WA 71685 Kristinton, ND 66973
+Tax Id: 900-76-1437 Tax Id: 934-91-7704
+IBAN: GB96KZTB85221072973831
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+
+stinton, ND 66973
+Tax Id: 900-76-1437 Tax Id: 934-91-7704
+IBAN: GB96KZTB85221072973831
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. NINTENDO 64 CONSOLE Plus 2 3,00 each 49,99 149,97 10% 164,97
+GAMES Barely Played With in
+PARTIAL ORIGINAL BOX
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DSS. 07292011
+0.
+8881 810
+,71685 ,D66973
+900.76.1437 93491.7704
+9621R85221072973831
+ES
+.D U S
+1. ED64SE2 3,00 49,99 149,97 10 164,97
+ES
+RRR
+SUR
+10 149,97 15,00 164,97
+$149,97 $15,00 $164,97
+--- VARIANT ---
+Invoice no: 18999056
+Date of issue: 07/29/2011
+Seller: Client:
+Wood-Kim Thompson PLC
+8881 Nicholas Grove 810 Adkins Canyon
+West Andrewshire, WA 71685 Kristinton, ND 66973
+Tax Id: 900-76-1437 Tax Id: 934-91-7704
+IBAN: GB96KZTB85221072973831
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. NINTENDO 64 CONSOLE Plus 2 3,00 each 49,99 149,97 10% 164,97
+GAMES Barely Played With in
+
+escription Qty UM Net price Net worth VAT [%] Gross
+worth
+1. NINTENDO 64 CONSOLE Plus 2 3,00 each 49,99 149,97 10% 164,97
+GAMES Barely Played With in
+PARTIAL ORIGINAL BOX
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DSS. 07292011
+0.
+8881 810
+,71685 ,D66973
+90076.1437 934.91.7704
+R9621R85221072973831
+ES
+.D U S
+1.ED64SE2 3,00 49,99 149,97 10 164,97
+ES
+RRR
+SUR
+10 149,97 15,00 164,97
+$149,97 $15,00 $164,97
+--- VARIANT ---
+Invoice no: 18999056
+Date of issue: 07/29/2011
+| Seller: Client:
+Wood-Kim Thompson PLE
+8881 Nicholas Grove 810 Adkins Canyon
+West. Andrewshire, WA 71685 Kristinton, ND 66973
+Tax Id: 900-76-1437 Tax Id: 934-91-7704
+IBAN: GB96KZTB85221072973831
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+i. NINTENDO'64:GONSOLE Plus 2 3,00 each 49:99 149,97 10% 164,97
+GAMES Barely.Played With in
+PARTIAL-ORIGINAL BOX
+|] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+
+00 each 49:99 149,97 10% 164,97
+GAMES Barely.Played With in
+PARTIAL-ORIGINAL BOX
+|] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DU 07292011
+. E
+8881 810
+.,71685 ,D66973
+90076.1437 93491.7704
+R9621R85221072973831
+.D U
+1.ED64SE2 3,00 4999 149,97 10 164,97
+ES.
+RRRR0
+SUR
+10 149,97 15,00 164,97
+$149,97 $15,00 $164,97
+--- VARIANT ---
+Invoice no: 18999056
+Date of issue: 07/29/2011
+Seller: Client:
+Wood-Kim Thompson PLC
+8881 Nicholas Grove 810 Adkins Canyon
+West Andrewshire, WA 71685 Kristinton, ND 66973
+Tax Id: 900-76-1437 Tax Id: 934-91-7704
+IBAN: GB96KZTB85221072973831
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. NINTENDO 64 CONSOLE Plus 2 3,00 each 49,99 149,97 10% 164,97
+GAMES Barely Played With in
+PARTIAL ORIGINAL BOX
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DSS 07292011
+S.
+0.
+8881 810
+,71685 ,D66973
+
+Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DSS 07292011
+S.
+0.
+8881 810
+,71685 ,D66973
+900761437 93491.7704
+9621R85221072973831
+ES
+.D U S
+1. ED64SE2 3,00 49,99 149,97 10 164,97
+ES
+RRR
+SUR
+10 149,97 15,00 164,97
+$149,97 $15,00 $164,97
+--- VARIANT ---
+Invoice no: 18999056
+Date of issue: 07/29/2011
+Seller: Client:
+Wood-Kim Thompson PLC
+8881 Nicholas Grove 810 Adkins Canyon
+West Andrewshire, WA 71685 Kristinton, ND 66973
+Tax Id: 900-76-1437 Tax Id: 934-91-7704
+IBAN: GB96KZTB85221072973831
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. NINTENDO 64 CONSOLE Plus 2 3,00 each 49,99 149,97 10% 164,97
+GAMES Barely Played With in
+PARTIAL ORIGINAL BOX
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 149,97 15,00 164,97
+Total $ 149,97 $ 15,00 $ 164,97
+--- VARIANT ---
+18999056
+DSS 07292011
+0.
+8881 810
+,71685 ,D66973
+900761437 934.91.7704
+96271R85221072973831
+ES
+.D U
+1.ED64SE2 3,00 49,99 149,97 10 164,97
+ES
+RRR
+SUR
+
+18999056
+DSS 07292011
+0.
+8881 810
+,71685 ,D66973
+900761437 934.91.7704
+96271R85221072973831
+ES
+.D U
+1.ED64SE2 3,00 49,99 149,97 10 164,97
+ES
+RRR
+SUR
+10 149,97 15,00 164,97
+$149,97 $15,00 $164,97
+--- END FILE: batch1-0501.jpg ---
+
+--- BEGIN FILE: batch1-1002.jpg ---
+Invoice no: 88834769
+Date of issue: 08/18/2011
+| Seller: Client:
+Kent LL€ Gonzalés PLC
+073 Henry Mountain Apt. 314 22587 Mia Cape |
+Allenbury; AR,83554 Jéremiahmouth, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927726
+1 ITEMS
+No. Déscription Qty UM Net price Networth VAT [%] Gross
+worth
+1, Wender Nation Kids Blue Mout. 2,00 ach 16;99 33,98 10%. 37,38
+Alien Slippers House Shoes Size
+VAT [%] Net worth VAT Gross worth
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+$8834769
+DS 08182011
+073.314 22587
+,R,83554 ,15364
+0945743857 983776600
+R5954828280927726
+11ES
+.D U
+1,S. 2,00€ 16,99 33,98 10. 37,38
+SSSSS
+$33,98 $3,40 $37,38
+--- VARIANT ---
+Invoice no: 88834769
+Date of issue: 08/18/2011
+Seller: Client:
+Kent LLC Gonzales PLC
+073 Henry Mountain Apt. 314 22587 Mia Cape
+Allenbury, AR 83554 Jeremiahmouth, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927726
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+
+h, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927726
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Wonder Nation Kids Blue Mout 2,00 each 16,99 33,98 10% 37,38
+Alien Slippers House Shoes Size
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 33,98 3,40 37,38
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+88834769
+D 08182011
+073.314 22587
+,R83554 ,15364
+94574.3857 983776600
+E5954828280927726
+ES
+.D U S
+1. 2,00 E 16,99 33,98 10 37,38
+SSS
+SUR
+10 33,98 3,40 37,38
+$33,98 $3,40 $37,38
+--- VARIANT ---
+Invoice no: 88834769
+Date of issue: 08/18/2011
+Seller: Client:
+Kent LLC Gonzales PLC
+073 Henry Mountain Apt. 314 22587 Mia Cape
+Allenbury, AR 83554 Jeremiahmouth, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927/726
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Wonder Nation Kids Blue Mout 2,00 each 16,99 33,98 10% 37,38
+Alien Slippers House Shoes Size
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+
+Gross
+worth
+1. Wonder Nation Kids Blue Mout 2,00 each 16,99 33,98 10% 37,38
+Alien Slippers House Shoes Size
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 33,98 3,40 31,36
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+88834769
+DS. 08182011
+073.314 22587
+,R83554 ,15364
+94574.3857 983.776600
+E5954828280927726
+ES
+.D U S
+1. 2,00 E 16,99 33,98 10 37,38
+SSS
+SUR
+10 33,98 3,40 31,36
+$33,98 $3,40 $37,38
+--- VARIANT ---
+Invoice no: 88834769
+Date of issue: 08/18/2011
+—___] Seller: Client:
+Kent LLE Gonzales PLC
+073 Henry Mountain Apt. 314 22587 Mia Cape
+Allenbury, AR 83554 Jeremiahmouth, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927726
+No. Description Qty UM Net price Networth VAT [%] Gross
+worth
+i. Wonder Nation Kids Blue Mout. 2,00 each 16,99 33,98 10% 37,38
+Alien Slippers House:Shoes Size,
+_ | SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 33,98 3,40 37,38
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+88834769
+D 08182011
+073.314 22587
+,R83554 ,15364
+
+VAT [%] Net worth VAT Gross worth
+10% 33,98 3,40 37,38
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+88834769
+D 08182011
+073.314 22587
+,R83554 ,15364
+0945743857 983776600
+E5954828280927726
+.D U
+1.SU. 2,00 16,99 33,98 10 37,38
+SSSS,
+1SUR
+10 33,98 3,40 37,38
+$33,98 $3,40 $37,38
+--- VARIANT ---
+Invoice no: 88834769
+Date of issue: 08/18/2011
+Seller: Client:
+Kent LLC Gonzales PLC
+073 Henry Mountain Apt. 314 22587 Mia Cape
+Allenbury, AR 83554 Jeremiahmouth, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927726
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Wonder Nation Kids Blue Mout 2,00 each 16,99 33,98 10% 37,38
+Alien Slippers House Shoes Size
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 33,98 3,40 37,38
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+88834769
+DS 08182011
+073.314 22587
+,R83554 ,15364
+945.743857 983776600
+S5954828280927726
+ES
+.D U S
+1. R 2,00 16,99 33,98 10 37,38
+SSS
+SUR
+10 33,98 3,40 37,38
+$33,98 $3,40 $37,38
+
+22587
+,R83554 ,15364
+945.743857 983776600
+S5954828280927726
+ES
+.D U S
+1. R 2,00 16,99 33,98 10 37,38
+SSS
+SUR
+10 33,98 3,40 37,38
+$33,98 $3,40 $37,38
+--- VARIANT ---
+Invoice no: 88834769
+Date of issue: 08/18/2011
+Seller: Client:
+Kent LLC Gonzales PLC
+073 Henry Mountain Apt. 314 22587 Mia Cape
+Allenbury, AR 83554 Jeremiahmouth, IN 15364
+Tax Id: 945-74-3857 Tax Id: 983-77-6600
+IBAN: GB59LHKM54828280927726
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Wonder Nation Kids Blue Mout 2,00 each 16,99 33,98 10% 37,38
+Alien Slippers House Shoes Size
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 33,98 3,40 37,38
+Total $ 33,98 $ 3,40 $ 37,38
+--- VARIANT ---
+88834769
+D 08182011
+S.
+073.314 22587
+,R83554 E,15364
+945.743857 983776600
+E5954828280927726
+ES
+.D U
+1. 2,00 E 16,99 33,98 10 37,38
+SSS
+SUR
+10 33,98 3,40 37,38
+$33,98 $3,40 $37,38
+--- END FILE: batch1-1002.jpg ---
+
+--- BEGIN FILE: batch1-0009.jpg ---
+Invoice ro: 81978187
+Date of issue: 01/17/2013
+—_____] Seller: Client:
+Padilla-Miller Jotinson Ltd
+53017 Lopez Locks — 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, €T 15849
+Tax Id:957-92-5322 Tax ld: 922-87-4664
+IBAN: GB9YTVPMR/4805066714957
+_____] ITEMS
+No. Déscription Qty UM Net price Networth VAT [%] Gross
+worth
+2.  Cuisinart.Stainless Steel Electric 3,00 each 19,90 59,70 10% 65,67
+Wine Opener - CWO-25. --Brand
+New ii the Box
+VAT [%] Net worth VAT Gross worth
+| 10% 113/45 11,34 124,79
+| Total $ 113,45 $ 11,34 $ 124,79
+--- VARIANT ---
+$1978187
+DSU 01172013
+53017 86731RS743
+,49620 ,€15849
+957925322 922874664
+R9ER74805066714957
+ES
+.D€ U SS
+2..SSE 3,00 19,90 59,70 10 65,67
+E025..R
+10 11345 11,34 124,79
+$113,45 $11,34 $124,79
+--- VARIANT ---
+Invoice no: 81978187
+Date of issue: 01/17/2013
+Seller: Client:
+Padilla-Miller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+
+ller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB91VPMR7/4805066714957
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Wine Bottle Holder 5,00 each 10,75 53,75 10% 59,13
+2. Cuisinart Stainless Steel Electric 3,00 each 19,90 59,70 10% 65,67
+Wine Opener - CWO-25 - Brand
+New in the Box
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 113,45 11,34 124,79
+Total $ 113,45 $ 11,34 $ 124,79
+--- VARIANT ---
+81978187
+DS. 01172013
+53017 86731RS743
+,49620 ,15849
+957925322 922874664
+E91ER74805066714957
+ES
+.D U S
+1. 5,00 E 10,75 53,75 10 59,13
+2. SSE 3,00 19,90 59,70 10 65,67
+0.25
+SUR
+10 113,45 11,34 124,79
+$113,45 $11,34 $124,79
+--- VARIANT ---
+Invoice no: 81978187
+Date of issue: 01/17/2013
+Seller: Client:
+Padilla-Miller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+
+ller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB91VPMR/4805066/14957
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1: Wine Bottle Holder 5,00 each 10,75 53,15 10% 59,13
+2. Cuisinart Stainless Steel Electric 3,00 each 19,90 59,70 10% 65,67
+Wine Opener - CWO-25 - Brand
+New in the Box
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 113,45 11,34 124,79
+Total $ 113,45 $ 11,34 $ 124,79
+--- VARIANT ---
+81978187
+DS 01172013
+53017 86731RS743
+,49620 ,15849
+95792.5322 922874664
+E91ER74805066714957
+ES
+.D U S
+1 5,00 E 10,75 53,15 10 59,13
+2. SSE 3,00 19,90 59,70 10 65,67
+0.25.
+SUR
+10 113,45 11,34 124,79
+$113,45 $11,34 $124,79
+--- VARIANT ---
+Invoice no: 81978187
+Date of issue: 01/17/2013
+—_] Seller: Client:
+Padilla-Miller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+
+ller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB9IVPMR74805066714957
+No. Description Qty UM Net price Networth VAT [%] Gross
+worth
+2. Cuisinart.Stainless Steel Electric 3,00 each 19,90 59,70 10% 65,67
+Wine Opener - CWO-25 - Brand
+New in the Box
+|] SUMMARY
+VAT [%] Net worth VAT Gross worth
+| 10% es a4 124,79
+Total $ 113,45 $ 11,34 $ 124,79
+--- VARIANT ---
+81978187
+DU 01172013
+53017 86731RS743
+,049620 ,E15849
+957925322 922874664
+9ER74805066714957
+.D U
+2. .SSE 3,00 19,90 59,70 10 65,67
+0.25R
+SUR
+108 4 124,79
+$113,45 $11,34 $124,79
+--- VARIANT ---
+Invoice no: 81978187
+Date of issue: 01/17/2013
+Seller: Client:
+Padilla-Miller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB91VPMR74805066714957
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+
+n, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB91VPMR74805066714957
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Wine Bottle Holder 5,00 each 10,75 53,75 10% 59,13
+2. Cuisinart Stainless Steel Electric 3,00 each 19,90 59,70 10% 65,67
+Wine Opener - CWO-25 - Brand
+New in the Box
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 113,45 11,34 124,79
+Total $ 113,45 $ 11,34 $ 124,79
+--- VARIANT ---
+81978187
+DS. 01172013
+53017 86731RS743
+,49620 ,15849
+957925322 922874664
+91ER74805066714957
+ES
+.D U S
+1. 5,00 10,75 53,75 10 59,13
+2. SSE 3,00 19,90 59,70 10 65,67
+0.25
+SUR
+10 113,45 11,34 124,79
+$113,45 $11,34 $124,79
+--- VARIANT ---
+Invoice no: 81978187
+Date of issue: 01/17/2013
+Seller: Client:
+Padilla-Miller Johnson Ltd
+53017 Lopez Locks 86731 Ryan Throughway Suite 743
+Alecborough, OH 49620 West Jason, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB9LVPMR74805066714957
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+
+n, CT 15849
+Tax Id: 957-92-5322 Tax Id: 922-87-4664
+IBAN: GB9LVPMR74805066714957
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+ae Wine Bottle Holder 5,00 each 10,75 53,75 10% 59,13
+2. Cuisinart Stainless Steel Electric 3,00 each 19,90 59,70 10% 65,67
+Wine Opener - CWO-25 - Brand
+New in the Box
+SUMMARY
+VAT [%] Net worth VAT Gross worth |
+10% 113,45 11,34 124,79
+Total $ 113,45 $ 11,34 $ 124,79 |
+--- VARIANT ---
+81978187
+DS 01172013
+53017 86731RS743
+,049620 ,15849
+957925322 922874664
+E91ER74805066714957
+ES
+.D U
+5,00 E 10,75 53,75 10 59,13
+2. SSE 3,00 19,90 59,70 10 65,67
+0.25R
+SUR
+10 113,45 11,34 124,79
+$113,45 $11,34 $124,79
+--- END FILE: batch1-0009.jpg ---
+
+--- BEGIN FILE: batch1-0018.jpg ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+___) Seller: Client:
+Lopez; Murfay and Johnston White Ltd
+Emilyshire; IN-44602 Port Stacey, NM 41817
+Tax [d:951-73-0229 Tax Id: 966-84-8472
+IBAN: GB48QUAZ93098629612648
+No. Description Qty UM Net price Networth VAT [%] Gross
+worth
+a, Nike Kids KD'Tvey.s:/'Nike Black 5,00 each 22,00 210,00 10%. 121,00.
+2. Lego Star Wars.Minifigures. 1,00 each 2,98 2,98 10% 3,28.
+Stormtrooper Darth. Vader Yoda
+Obi Van Mandalorian New
+6407859174 Toddler'kids
+: Childven'sizo Se Blue
+4. Oomphies Boys.Ankle. Boots 4,00 each 11,99 47,96 10% 52,76
+5, jordaw 20 Retro Fusion RedSize 3,00 each 6000 180,00 10%. 198,00:
+| oY!
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 5,75 5,75 10% 6,33
+10¢
+VAT [%] Net worth VAT Gross worth
+| LO%. ATA;64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+DSU 01052017
+E,44602 S,41817
+951730229 966848472
+R480U293098629612648
+.D U S
+,DE.6R 5,00 22,00 210,00 10. 121,00.
+2.SS.. 1,00 2,98 2,98 10 3,28.
+SED.
+6407859174
+
+7
+E,44602 S,41817
+951730229 966848472
+R480U293098629612648
+.D U S
+,DE.6R 5,00 22,00 210,00 10. 121,00.
+2.SS.. 1,00 2,98 2,98 10 3,28.
+SED.
+6407859174
+ES8
+4.RS..R 4,00 11,99 47,96 10 52,76
+5,20REUSRES3,00 6000 180,00 10. 198,00
+6.2D€S 1,00 5,75 5,75 10 6,33
+10€
+10. 464 47,16 518,80
+$471,64 $47,16 $518,80
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+Seller: Client:
+Lopez, Murray and Johnston White Ltd
+62820 White Glen 58435 Kline Wall
+Emilyshire, IN 44602 Port Stacey, NM 41817
+Tax Id: 951-73-0229 Tax Id: 966-84-8472
+IBAN: GB480UAZ93098629612648
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Nike Kids KD Trey 5 / Nike Black 5,00 each 22,00 110,00 10% 121,00
+Size 4.5aY
+2. Lego Star Wars Minifigures 1,00 each 2,98 2,98 10% 3,28
+Stormtrooper Darth Vader Yoda
+Obi Van Mandalorian New
+3. Nike Air Jordan 1 Mid Obsidian 5,00 each 24,99 124,95 10% 137,44
+640735-174 Toddler Kids
+Children Size 8C Blue
+
+Vader Yoda
+Obi Van Mandalorian New
+3. Nike Air Jordan 1 Mid Obsidian 5,00 each 24,99 124,95 10% 137,44
+640735-174 Toddler Kids
+Children Size 8C Blue
+4. Oomphies Boys Ankle Boots 4,00 each 11,99 47,96 10% 52,76
+Shoes Gray Green Kids Size 2
+EUC
+5. Jordan 10 Retro Fusion Red Size 3,00 each 60,00 180,00 10% 198,00
+6Y
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 5,75 5,75 10% 6,33
+10c
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+DS. 01052017
+62820 58435
+E,44602 S,41817
+951730229 966848472
+E480U293098629612648
+ES
+.D U S
+1. D5 5,00 22,00 110,00 10 121,00
+S4.5
+2. S 1,00 E 2,98 2,98 10 3,28
+SD
+3. 1 5,00 24,99 124,95 10 137,44
+640735174
+S8
+4. 4,00 E 11,99 47,96 10 52,76
+SS2
+EU
+5. 10RRS 3,00 60,00 180,00 10 198,00
+6. 2DS 1,00 E 5,75 5,75 10 6,33
+10
+SUR
+10 471,64 47,16 518,80
+$471,64 $47,16 $518,80
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+Seller: Client:
+Lopez, Murray and Johnston White Ltd
+
+,16 518,80
+$471,64 $47,16 $518,80
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+Seller: Client:
+Lopez, Murray and Johnston White Ltd
+62820 White Glen 58435 Kline Wall
+Emilyshire, IN 44602 Port Stacey, NM 41817
+Tax Id: 951-73-0229 Tax Id: 966-84-8472
+IBAN: GB480UAZ93098629612648
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Nike Kids KD Trey 5 / Nike Black 5,00 each 22,00 110,00 10% 121,00
+Size 4.5aY
+2: Lego Star Wars Minifigures 1,00 each 2,98 2,98 10% 3,28
+Stormtrooper Darth Vader Yoda
+Obi Van Mandalorian New
+3. Nike Air Jordan 1 Mid Obsidian 5,00 each 24,99 124,95 10% 137,44
+640735-174 Toddler Kids
+Children Size 8C Blue
+4, Oomphies Boys Ankle Boots 4,00 each 11,99 47,96 10% 52,76
+Shoes Gray Green Kids Size 2
+EUC
+5. Jordan 10 Retro Fusion Red Size 3,00 each 60,00 180,00 10% 198,00
+6Y
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 5,75 5,75 10% 6,33
+10c
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+
+00 10% 198,00
+6Y
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 5,75 5,75 10% 6,33
+10c
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+DSU. 01052017
+62820 58435
+E,44602 S,41817
+951.73.0229 96684.8472
+E480U293098629612648
+ES
+.D U S
+1. D5 5,00 E 22,00 110,00 10 121,00
+S4.5
+2 S 1,00 2,98 2,98 10 3,28
+SD
+3. 1 5,00 E 24,99 124,95 10 137,44
+640735.174
+S8€
+4, 4,00 E 11,99 47,96 10 52,76
+SS2
+EU
+5. 10RRS 3,00 E 60,00 180,00 10 198,00
+6. 21DS 1,00 5,75 5,75 10 6,33
+10
+SUR
+10 471,64 47,16 518,80
+$471,64 $47,16 $518,80
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+| Seller: Client:
+Lopez, Murray and Johnston White Ltd
+62820 White Glen 58435 Kline Wall
+Emilyshire, IN-44602 Port Stacey, NM 41817
+Tax Id: 951-73-0229 Tax Id: 966-84-8472
+IBAN: GB480UAZ93098629612648
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+i. Nike Kids KB Trey.5:/Nike Black 5,00 ach 22;00 410,00 10%. 121,00
+Size-4u5aV
+
+612648
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+i. Nike Kids KB Trey.5:/Nike Black 5,00 ach 22;00 410,00 10%. 121,00
+Size-4u5aV
+2. Lego Star Wars Minifigures 1,00 each 2,98 2,98 10% 3,28
+Stormtrooper Darth Vader Yoda
+Obi Van Mandalorian New
+3, Nike Al Jordan t Mid Obsidian 300 Gach 24599 124;95 10%; 132,44
+6407854174 Toddler‘Kids
+Ghildren' Size Se Blue
+4.  Oomphies Boys Ankle Boots 4,00 each 11,99 47,96 10% 52,76
+Shoes Gray Green Kids Size. 2
+5. Jordan 10) Retro Fusion Red Size 3,00 each 60300 180,00 10%. 198,00
+oY
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 5,75 5,75 10% 6,33
+10¢
+|] SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+D. 01052017
+62820 58435
+E,.44602 S,41817
+951730229 966848472
+480U293098629612648
+.D U
+.SD.57R 5,00 22,00 410,00 10. 121,00
+S45
+2. S 1,00 2,98 2,98 10 3,28
+SD
+3,SS 300€ 24599 12495 10, 132,44
+6407854174R
+ESS
+4. 4,00 11,99 47,96 10 52,76
+SS.2
+
+7R 5,00 22,00 410,00 10. 121,00
+S45
+2. S 1,00 2,98 2,98 10 3,28
+SD
+3,SS 300€ 24599 12495 10, 132,44
+6407854174R
+ESS
+4. 4,00 11,99 47,96 10 52,76
+SS.2
+5.10RRES 3,00 60300 180,00 10. 198,00
+6. U02DS 1,00 5,75 5,75 10 6,33
+10
+SUR
+10 471,64 47,16 518,80
+$471,64 $47,16 $518,80
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+Seller: Client:
+Lopez, Murray and Johnston White Ltd
+62820 White Glen 58435 Kline Wall
+Emilyshire, IN 44602 Port Stacey, NM 41817
+Tax Id: 951-73-0229 Tax Id: 966-84-8472
+IBAN: GB480UAZ93098629612648
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Nike Kids KD Trey 5 / Nike Black 5,00 each 22,00 110,00 10% 121,00
+Size 4.5aY
+2. Lego Star Wars Minifigures 1,00 each 2,98 2,98 10% 3,28
+Stormtrooper Darth Vader Yoda
+Obi Van Mandalorian New
+3. Nike Air Jordan 1 Mid Obsidian 5,00 each 24,99 124,95 10% 137,44
+640735-174 Toddler Kids
+Children Size 8C Blue
+4. Oomphies Boys Ankle Boots 4,00 each 11,99 47,96 10% 52,76
+
+Obsidian 5,00 each 24,99 124,95 10% 137,44
+640735-174 Toddler Kids
+Children Size 8C Blue
+4. Oomphies Boys Ankle Boots 4,00 each 11,99 47,96 10% 52,76
+Shoes Gray Green Kids Size 2
+EUC
+5. Jordan 10 Retro Fusion Red Size 3,00 each 60,00 180,00 10% 198,00
+6Y
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 5,75 5,75 10% 6,33
+10c
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+DS 01052017
+62820 58435
+E,44602 S,41817
+951730229 966848472
+R480U293098629612648
+ES
+.D U S
+1. D5 5,00 22,00 110,00 10 121,00
+S4.54
+2. S 1,00 2,98 2,98 10 3,28
+SD
+3. 1 5,00 24,99 124,95 10 137,44
+640735.174
+S8
+4. 4,00 11,99 47,96 10 52,76
+SS2
+EU
+5. 10RRS 3,00 60,00 180,00 10 198,00
+6. 02DS 1,00 5,75 5,75 10 6,33
+10
+SUR
+10 471,64 47,16 518,80
+$471,64 $47,16 $518,80
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+Seller: Client:
+Lopez, Murray and Johnston White Ltd
+62820 White Glen 58435 Kline Wall
+
+--- VARIANT ---
+Invoice no: 36187296
+Date of issue: 01/05/2017
+Seller: Client:
+Lopez, Murray and Johnston White Ltd
+62820 White Glen 58435 Kline Wall
+Emilyshire, IN 44602 Port Stacey, NM 41817
+Tax Id: 951-73-0229 Tax Id: 966-84-8472
+IBAN: GB480UAZ93098629612648
+ITEMS
+No. Description Qty UM Net price Net worth VAT [%] Gross
+worth
+1. Nike Kids KD Trey 5 / Nike Black 5,00 each 22,00 110,00 10% 121,00
+Size 4.5aY
+2: Lego Star Wars Minifigures 1,00 each 2,98 2,98 10% 3,28
+Stormtrooper Darth Vader Yoda
+Obi Van Mandalorian New
+3. Nike Air Jordan 1 Mid Obsidian 5,00 each 24,99 124,95 10% 137,44
+640735-174 Toddler Kids
+Children Size 8C Blue
+4. Oomphies Boys Ankle Boots 4,00 each 11,99 47,96 10% 52,76
+Shoes Gray Green Kids Size 2
+EUC
+5: Jordan 10 Retro Fusion Red Size 3,00 each 60,00 180,00 10% 198,00
+6Y
+6. Jordan Hydro 2 (TD)-Child Size 1,00 each 575 5,75 10% 6,33
+10c
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+
+each 575 5,75 10% 6,33
+10c
+SUMMARY
+VAT [%] Net worth VAT Gross worth
+10% 471,64 47,16 518,80
+Total $ 471,64 $ 47,16 $ 518,80
+--- VARIANT ---
+36187296
+DS 01052017
+S.
+62820 58435
+E,44602 S,41817
+951730229 96684.8472
+480U293098629612648
+ES
+.D U
+1.D5 5,00 22,00 110,00 10 121,00
+S4.5
+2 S 1,00 2,98 2,98 10 3,28
+SD
+3. 1 5,00 24,99 124,95 10 137,44
+640735.174
+S8€
+4. 4,00 11,99 47,96 10 52,76
+SS2
+EU
+5 10RRS 3,00 60,00 180,00 10 198,00
+6. 2DS 1,00 575 5,75 10 6,33
+10
+SUR
+10 471,64 47,16 518,80
+$471,64 $47,16 $518,80
+--- END FILE: batch1-0018.jpg ---
